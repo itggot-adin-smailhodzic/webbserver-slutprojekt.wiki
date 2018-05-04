@@ -1,1 +1,3 @@
-# WELCOME TO MY MINE, WE ARE MINING DIAMONDS. WE DON'T GOTTA STRIPMINE, WE DON'T HAVE TO FIGHT MOBS. WELCOME TO MY MINE, PLAY THAT NOTEBLOCK NICELY, SHOW ME ALL THOSE EMERALDS, WE DON'T GOTTA DODGE LAVA.
+# Webbserver-Slutprojekt:
+
+Appens funktionalitet är att man kan lägga till vänner, chatta och lägga upplägg på forum, som säkras med hjälp av ett inloggnings- och autentiseringssystem. Informationen om varje användare lagras på en databas, därmed dess relationer till andra användare och forumuppläggen.
